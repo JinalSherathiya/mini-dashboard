@@ -1,0 +1,68 @@
+.projects-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.project-stats-row {
+  margin-bottom: 0 !important;
+}
+
+.project-stat-card {
+  border-radius: 10px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.project-stat-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+  transform: translateY(-1px);
+}
+
+.project-stat-label {
+  margin-bottom: 8px;
+}
+
+.project-stat-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.add-form-card {
+  border-radius: 12px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
+}
+
+.add-form-card .ant-card-head {
+  border-bottom: 1px solid #f1f5f9;
+  min-height: 48px;
+}
+
+.table-card {
+  border-radius: 12px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
+  overflow: hidden;
+}
+
+.table-card .ant-table-thead > tr > th {
+  background: #f8fafc !important;
+  color: #475569;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.table-card .ant-table-row:hover > td {
+  background: #f8fafc !important;
+}
+
+.editing-row > td {
+  background: #fffbeb !important;
+}
